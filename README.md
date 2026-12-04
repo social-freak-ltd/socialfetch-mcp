@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/NipunaRanasinghe/awesome-ai-agents/blob/main/EMERGING.md"><img src="https://img.shields.io/badge/Emerging_in-Awesome_AI_Agents-0969da" alt="Emerging in Awesome AI Agents"></a>
+</p>
+
+<p align="center">
   <a href="https://www.socialfetch.dev/docs/integrations/mcp">Documentation</a>
   |
   <a href="https://www.socialfetch.dev/docs/api">API reference</a>
